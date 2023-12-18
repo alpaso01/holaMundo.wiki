@@ -47,6 +47,8 @@ estos comentarios para que también puedan ver el contenido
 rápidamente
 
 ## - MENSAJES DIRECTOS
+![md insta](https://github.com/alpaso01/holaMundo/assets/150140527/fbda0098-51b8-43f7-a8ff-c6f65c01f8ac)
+
 
 • Envía mensajes, fotos y videos a tus amigos en Instagram o
 Facebook con efectos y texto incluidos. También puedes enviar
