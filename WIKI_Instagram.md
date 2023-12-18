@@ -142,3 +142,5 @@ Tiene reglas estrictas.
 Modifica su algoritmo.
 Hay cuentas falsas.
 
+![316c55de0dee174af312a5be95a6bd51](https://github.com/alpaso01/holaMundo/assets/150140527/3f5b2847-9a04-4610-b6f1-cbf37a841c61)
+
