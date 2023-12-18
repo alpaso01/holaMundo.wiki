@@ -41,6 +41,10 @@ Likes/ Me Gusta
 ![megusta insta](https://github.com/alpaso01/holaMundo/assets/150140527/4ac23a64-910d-40e6-9298-d1e6bb56eb95)
 
 
+
+
+
+
 • Otra gran opción para la interacción entre usuarios son los
 comentarios que se pueden realizar en las publicaciones. Además de
 comentar la foto o el vídeo en cuestión, puedes etiquetar a amigos en
