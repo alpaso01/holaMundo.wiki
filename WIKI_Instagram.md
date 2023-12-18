@@ -79,6 +79,8 @@ computadora.
 
 
 ## - COMUNICACIÓN ENTRE APPS 
+![COMUNICACIÓN ENTRE APPS](https://github.com/alpaso01/holaMundo/assets/150140527/f049cd7d-dec7-436f-8655-83b12f822e62)
+
 
 • Conéctate sin problemas con familiares y amigos en Instagram y Facebook usando
 cualquiera de las dos apps para enviar mensajes y unirte a videochats
