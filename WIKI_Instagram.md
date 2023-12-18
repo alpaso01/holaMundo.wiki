@@ -31,6 +31,7 @@ que desees consultar. Y A través del icono “Más”, podrás acceder a otras 
 configuración. 
 
 ## - LIKES / MEGUSTA
+![megusta insta](https://github.com/alpaso01/holaMundo/assets/150140527/4ac23a64-910d-40e6-9298-d1e6bb56eb95)
 
 • Los famosos likes, que tienen como símbolo un corazón que
 se vuelve rojo, es quizás la característica más importante y
@@ -38,12 +39,6 @@ querida dentro de la aplicación. Con ellos, puedes medir la
 popularidad y la interacción de tus publicaciones y a cuántas
 personas les gustó lo que publicaste.
 Likes/ Me Gusta
-![megusta insta](https://github.com/alpaso01/holaMundo/assets/150140527/4ac23a64-910d-40e6-9298-d1e6bb56eb95)
-
-
-
-
-
 
 • Otra gran opción para la interacción entre usuarios son los
 comentarios que se pueden realizar en las publicaciones. Además de
