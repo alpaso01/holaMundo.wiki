@@ -1,6 +1,6 @@
-### Bienvenido a la wiki de la aplicación Instagram.
+# Bienvenido a la wiki de la aplicación Instagram.
 
-##En esta wiki vamos a ver contenido como:
+## En esta wiki vamos a ver contenido como:
 - Que es y para que sirve Instagram 
 - ventajas y desventajas de la aplicación
 - funcionalidades y no funcionalidades
